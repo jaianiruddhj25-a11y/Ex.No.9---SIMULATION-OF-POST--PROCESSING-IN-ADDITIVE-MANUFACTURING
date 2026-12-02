@@ -46,7 +46,11 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
-<img width="752" height="702" alt="Screenshot 2026-12-02 160212" src="https://github.com/user-attachments/assets/31713d73-b8b8-4495-be11-94f5a6ffcf63" />
+<img width="1026" height="541" alt="Screenshot 2026-12-02 160013" src="https://github.com/user-attachments/assets/e04f980e-b9e6-4eb5-9139-0b41ca9c718b" />
+<img width="1035" height="541" alt="Screenshot 2026-12-02 160034" src="https://github.com/user-attachments/assets/6dda9387-a440-442b-85e2-63ef9b29adc8" />
+<img width="1050" height="535" alt="Screenshot 2026-12-02 160129" src="https://github.com/user-attachments/assets/aa622dba-9108-43ec-9019-3629aec764ca" />
+
+
 
 ### Name: Jai Aniruddh J
 ### Register Number: 26011052
